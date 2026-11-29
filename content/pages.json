@@ -5682,5 +5682,21 @@
     "createdAt": "2026-11-29T02:01:26.068Z",
     "createdBy": "derek",
     "noindex": true
+  },
+  {
+    "id": "pg-427",
+    "path": "/lp-vip-new",
+    "type": "page",
+    "title": "LP VIP v2",
+    "seoTitle": "Website Packages From $699 + Free SEO | Nifty Websites",
+    "seoDescription": "Get a website that grows your business. Starter from $699, Professional from $1,499, with $2,000 worth of SEO included in every new website build.",
+    "layout": "mockup",
+    "headerPartId": null,
+    "footerPartId": null,
+    "status": "draft",
+    "updatedAt": "2026-11-29T02:37:50.481Z",
+    "updatedBy": "mia",
+    "createdAt": "2026-11-29T02:37:50.481Z",
+    "createdBy": "mia"
   }
 ]
