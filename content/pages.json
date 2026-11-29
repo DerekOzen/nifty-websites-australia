@@ -5676,9 +5676,9 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "published",
-    "updatedAt": "2026-11-29T02:01:51.758Z",
-    "updatedBy": "derek",
+    "status": "draft",
+    "updatedAt": "2026-11-29T02:42:40.846Z",
+    "updatedBy": "mia",
     "createdAt": "2026-11-29T02:01:26.068Z",
     "createdBy": "derek",
     "noindex": true
