@@ -5665,5 +5665,21 @@
     "createdBy": "gabriel",
     "updatedAt": "2026-11-23T22:19:47.092Z",
     "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-426",
+    "path": "/lp",
+    "type": "page",
+    "title": "LP",
+    "seoTitle": "Website Packages From $699 + Free SEO | Nifty Websites",
+    "seoDescription": "Get a website that grows your business. Starter from $699, Professional from $1,499, with $2,000 worth of SEO included in every new website build.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-4",
+    "status": "draft",
+    "updatedAt": "2026-11-29T02:01:26.068Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-11-29T02:01:26.068Z",
+    "createdBy": "derek"
   }
 ]
