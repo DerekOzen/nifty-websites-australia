@@ -5668,7 +5668,7 @@
   },
   {
     "id": "pg-426",
-    "path": "/lp",
+    "path": "/lp-vip",
     "type": "page",
     "title": "LP",
     "seoTitle": "Website Packages From $699 + Free SEO | Nifty Websites",
@@ -5677,9 +5677,10 @@
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
     "status": "published",
-    "updatedAt": "2026-11-29T02:01:38.677Z",
+    "updatedAt": "2026-11-29T02:01:51.758Z",
     "updatedBy": "derek",
     "createdAt": "2026-11-29T02:01:26.068Z",
-    "createdBy": "derek"
+    "createdBy": "derek",
+    "noindex": true
   }
 ]
