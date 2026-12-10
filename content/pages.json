@@ -5709,11 +5709,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T04:19:43.619Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T04:19:43.619Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T04:24:04.109Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/how-to-get-a-domain-name-in-australia-a--3475efd5.jpg",
+    "featuredImageAlt": "Business owner setting up a domain name for an Australian business website. "
   },
   {
     "id": "pg-429",
