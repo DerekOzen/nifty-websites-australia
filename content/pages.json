@@ -5763,11 +5763,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T04:19:43.619Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T04:19:43.619Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T05:10:43.524Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/best-architecture-websites-what-leading--8c1f2d80.jpg",
+    "featuredImageAlt": "Best architecture websites featuring a modern architectural portfolio and clean website design. "
   },
   {
     "id": "pg-432",
