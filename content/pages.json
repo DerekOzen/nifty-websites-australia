@@ -5818,10 +5818,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T05:30:35.226Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T05:30:35.226Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T05:35:13.246Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/nifty-websites-australia-logo-6260298a.png",
+    "featuredImageAlt": "Nifty Websites Australia logo on a black background featuring white and gold leaves above the text, .com.au in a yellow badge, and an Australian flag icon."
   }
 ]
