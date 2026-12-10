@@ -5745,11 +5745,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T04:19:43.619Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T04:19:43.619Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T04:28:42.522Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/what-the-best-financial-services-website-7370c165.jpg",
+    "featuredImageAlt": "Financial services website displayed on a laptop in a professional office. "
   },
   {
     "id": "pg-431",
