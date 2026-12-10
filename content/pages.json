@@ -5781,11 +5781,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T04:19:43.619Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T04:19:43.619Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T05:11:27.395Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/best-cafe-websites-in-australia-7-things-01e85ef0.jpg",
+    "featuredImageAlt": "Australian cafe website design displayed on a laptop with menu and food photography. "
   },
   {
     "id": "pg-433",
