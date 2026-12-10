@@ -5727,11 +5727,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-4",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T04:19:43.619Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T04:19:43.619Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T04:25:58.740Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/ndis-provider-website-checklist-what-par-57bf7edf.jpg",
+    "featuredImageAlt": "NDIS provider website checklist showing an accessible and organised website design. "
   },
   {
     "id": "pg-430",
